@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support — Steady Morning: AS Visit Log</title>
+<style>
+:root { --bg: #F7F5F0; --surface: #FFFFFF; --primary: #245753; --soft: #E2EFEE; --text: #1B2221; --muted: #4A5654; --border: #DDD7CC; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111615; --surface: #1B2322; --primary: #6EB5AE; --soft: #1D3533; --text: #F2F4F3; --muted: #BAC7C5; --border: #2E3B39; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+nav { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 32px; font-size: 15px; }
+nav a { color: var(--primary); text-decoration: none; font-weight: 600; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; color: var(--primary); }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; margin: 16px 0; }
+.pill { display: inline-block; background: var(--soft); color: var(--primary); font-weight: 600; font-size: 13px; padding: 6px 12px; border-radius: 999px; margin-bottom: 12px; }
+.muted { color: var(--muted); font-size: 14px; }
+ul { padding-left: 20px; }
+footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a href="./">Overview</a>
+    <a href="./support.html">Support &amp; FAQ</a>
+    <a href="./privacy.html">Privacy Policy</a>
+  </nav>
+  <h1>Support &amp; FAQ</h1>
+  <p>Need help with Steady Morning? Contact us anytime at <a href="mailto:mattalvarado182@gmail.com">mattalvarado182@gmail.com</a>.</p>
+
+  <div class="card">
+    <h2>Where is my data stored?</h2>
+    <p>All check-ins, flares, medications, and doctor questions are stored locally on your device in an app-private folder with iOS Complete File Protection and excluded from iCloud backups. We do not operate servers or user accounts.</p>
+  </div>
+
+  <div class="card">
+    <h2>How do I share my Visit Summary with my rheumatologist?</h2>
+    <p>Open the <strong>Visit</strong> tab, choose your date range (30 days, 90 days, or 6 months), add any questions for your doctor, and tap <strong>Preview &amp; Share Visit PDF</strong>. You can AirDrop, print, email, or save the PDF directly from the iOS Share Sheet.</p>
+  </div>
+
+  <div class="card">
+    <h2>How do I back up or delete my data?</h2>
+    <p>Open <strong>Settings</strong> (gear icon on Today). You can export a local JSON backup file whenever you choose, or permanently erase all entries with <strong>Delete All Data</strong>.</p>
+  </div>
+
+  <div class="card">
+    <h2>Medical Disclaimer</h2>
+    <p class="muted">Steady Morning is a personal log only. It does not diagnose, treat, cure, or prevent any disease and does not replace advice from your doctor or rheumatologist.</p>
+  </div>
+
+  <footer>&copy; 2026 Matthew J. Alvarado. All rights reserved.</footer>
+</div>
+</body>
+</html>

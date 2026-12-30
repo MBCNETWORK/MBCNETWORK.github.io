@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Steady Morning: AS Visit Log</title>
+<style>
+:root { --bg: #F7F5F0; --surface: #FFFFFF; --primary: #245753; --soft: #E2EFEE; --text: #1B2221; --muted: #4A5654; --border: #DDD7CC; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111615; --surface: #1B2322; --primary: #6EB5AE; --soft: #1D3533; --text: #F2F4F3; --muted: #BAC7C5; --border: #2E3B39; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+nav { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 32px; font-size: 15px; }
+nav a { color: var(--primary); text-decoration: none; font-weight: 600; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 12px; color: var(--primary); }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px 24px; margin: 16px 0; }
+.pill { display: inline-block; background: var(--soft); color: var(--primary); font-weight: 600; font-size: 13px; padding: 6px 12px; border-radius: 999px; margin-bottom: 12px; }
+.muted { color: var(--muted); font-size: 14px; }
+ul { padding-left: 20px; }
+footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a href="./">Overview</a>
+    <a href="./support.html">Support &amp; FAQ</a>
+    <a href="./privacy.html">Privacy Policy</a>
+  </nav>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Effective Date: December 30, 2026</p>
+
+  <div class="card">
+    <h2>Data Not Collected</h2>
+    <p>Steady Morning: AS Visit Log does <strong>not</strong> collect, transmit, sell, or share any personal or health information. There are no accounts, no cloud servers, no third-party analytics, and no advertising SDKs.</p>
+  </div>
+
+  <div class="card">
+    <h2>On-Device Storage &amp; Backup Exclusion</h2>
+    <p>Everything you enter (check-ins, pain areas, flares, medications, questionnaire answers, and doctor questions) stays strictly on your device. Files are written using iOS Complete File Protection (<code>NSFileProtectionComplete</code>) and explicitly excluded from automatic iCloud backups (<code>isExcludedFromBackup = true</code>). You may optionally enable Face ID / Passcode App Lock in Settings.</p>
+  </div>
+
+  <div class="card">
+    <h2>User-Initiated Sharing &amp; Local Notifications</h2>
+    <p>PDF visit summaries and JSON backups are generated locally on your device and are only shared when you explicitly tap Share in the iOS Share Sheet. Optional check-in and medication reminders use Apple's local <code>UNUserNotificationCenter</code> on your device without sending data to any server.</p>
+  </div>
+
+  <div class="card">
+    <h2>Deletion &amp; Contact</h2>
+    <p>You can permanently delete all data at any time from <strong>Settings &gt; Delete All Data</strong> or by deleting the app. Questions? Email <a href="mailto:mattalvarado182@gmail.com">mattalvarado182@gmail.com</a>.</p>
+  </div>
+
+  <footer>&copy; 2026 Matthew J. Alvarado. All rights reserved.</footer>
+</div>
+</body>
+</html>
